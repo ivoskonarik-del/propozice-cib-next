@@ -57,6 +57,8 @@ since
 
 Supporting the Hippokrates Endowment Fund has been a longstanding commitment of CIB GROUP. Each year, we host a charity concert featuring Radka, Eva and Emma Španko together with EvRam Band. Our business partners and friends also join us in supporting the fund during the evening.
 
+At the 2026 concert, CIB GROUP donated CZK 1 million to the Hippokrates Endowment Fund, and more than CZK 1.5 million was raised over the evening in total.
+
 The Hippokrates Endowment Fund supports care for patients of the Gynaecological Oncology Centre at the General University Hospital in Prague, education for doctors and nurses, and improvements to the environment in which treatment is provided.
 
 Our support for the fund is a long term commitment and a tradition since 2014 that we intend to continue developing.

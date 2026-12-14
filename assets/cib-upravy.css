@@ -800,3 +800,6 @@ html body :is(#content-testi .testi-list p,.aj-text p,.cib-write__side>p,.philan
 @media (min-width:1200px){#fakturace .pg-bill{grid-template-columns:repeat(4,minmax(0,1fr));gap:2.4vw 2vw}}
 @media (min-width:1200px){#fakturace .pg-bill b{font-size:18px;text-wrap:balance}}
 /* konec: loga Hippokrates a fakturace (Eva, 3. 11.) */
+/* ZAC hippokrates 2026-12-14 */
+#hippokrates .gal__item[data-i="9"]{order:9;display:none}#hippokrates .gal__item[data-i="10"]{order:10;display:none}#hippokrates .gal__item[data-i="11"]{order:11;display:none}#hippokrates .gal__item[data-i="12"]{order:12;display:none}#hippokrates .gal__item[data-i="13"]{order:13;display:none}#hippokrates .gal__item[data-i="14"]{order:14;display:none}#hippokrates .gal__item[data-i="15"]{order:15;display:none}#hippokrates .gal__item[data-i="16"]{order:16;display:none}#hippokrates .gal__item[data-i="17"]{order:17;display:none}
+/* KON hippokrates 2026-12-14 */
