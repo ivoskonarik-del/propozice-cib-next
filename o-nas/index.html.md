@@ -57,8 +57,6 @@ od roku
 
 Podpora Nadačního fondu Hippokrates je dlouholetou součástí CIB GROUP. Každoročně pořádáme benefiční koncert, na kterém vystupují Radka, Eva a Emma Španko společně s EvRam Band. K podpoře fondu se během večera připojují také naši obchodní partneři a přátelé.
 
-Na koncertě v roce 2026 věnovala CIB GROUP Nadačnímu fondu Hippokrates 1 milion korun a celkem se během večera vybralo přes 1,5 milionu korun.
-
 Nadační fond Hippokrates podporuje péči o pacientky Onkogynekologického centra Všeobecné fakultní nemocnice v Praze, vzdělávání lékařů a sester a zlepšování prostředí, ve kterém léčba probíhá.
 
 Nejde pro nás o jednorázový dar. Koncert se stal každoroční tradicí, která začala roku 2014 v kapli svatého Kříže u Apolináře. Podpora fondu je pro nás dlouhodobým závazkem a tradicí, kterou chceme dále rozvíjet.
@@ -71,6 +69,20 @@ Výběr videí přibližuje atmosféru večerů, které se staly pevnou součás
 6. 12. 2025 · Kaiserštejnský palác
 
 Video se z YouTube načte až po kliknutí.
+
+Koncert 2026
+
+Dar CIB GROUP
+
+1 mil. Kč
+
+pro Nadační fond Hippokrates
+
+Vybráno celkem přes
+
+1,5 mil. Kč
+
+během večera pro Nadační fond Hippokrates
 
 Nadační fond Hippokrates
 Více o naší podpoře Nadačního fondu Hippokrates
